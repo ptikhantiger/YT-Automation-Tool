@@ -1,0 +1,323 @@
+﻿[Script Info]
+Title: Captions
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,80,80,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.95,Default,,0,0,0,,Welcome Back to the channel
+Dialogue: 0,0:00:01.95,0:00:04.51,Default,,0,0,0,,Imagine waking up in the morning opening your
+Dialogue: 0,0:00:04.51,0:00:07.59,Default,,0,0,0,,front door and stepping into a desert so hot
+Dialogue: 0,0:00:07.59,0:00:10.13,Default,,0,0,0,,that staying outside for too long can become
+Dialogue: 0,0:00:10.13,0:00:11.27,Default,,0,0,0,,dangerous
+Dialogue: 0,0:00:11.27,0:00:13.73,Default,,0,0,0,,Now imagine that your house is not above the
+Dialogue: 0,0:00:13.73,0:00:14.63,Default,,0,0,0,,ground
+Dialogue: 0,0:00:14.63,0:00:15.99,Default,,0,0,0,,It is inside it
+Dialogue: 0,0:00:15.99,0:00:17.70,Default,,0,0,0,,No normal windows
+Dialogue: 0,0:00:17.70,0:00:19.48,Default,,0,0,0,,No ordinary neighborhood
+Dialogue: 0,0:00:19.48,0:00:22.16,Default,,0,0,0,,Just rooms carved into the earth hidden beneath
+Dialogue: 0,0:00:22.16,0:00:24.30,Default,,0,0,0,,a landscape that looks almost like another
+Dialogue: 0,0:00:24.30,0:00:25.15,Default,,0,0,0,,planet
+Dialogue: 0,0:00:25.15,0:00:27.12,Default,,0,0,0,,And this is not a movie set
+Dialogue: 0,0:00:27.12,0:00:29.02,Default,,0,0,0,,People actually live here
+Dialogue: 0,0:00:29.02,0:00:31.63,Default,,0,0,0,,Welcome to Coober Pedy a small town in the
+Dialogue: 0,0:00:31.63,0:00:33.92,Default,,0,0,0,,middle of the Australian outback
+Dialogue: 0,0:00:33.92,0:00:36.56,Default,,0,0,0,,From above it looks almost empty
+Dialogue: 0,0:00:36.56,0:00:37.65,Default,,0,0,0,,Red earth
+Dialogue: 0,0:00:37.65,0:00:38.55,Default,,0,0,0,,Dust
+Dialogue: 0,0:00:38.55,0:00:39.45,Default,,0,0,0,,Rock
+Dialogue: 0,0:00:39.45,0:00:41.86,Default,,0,0,0,,Hundreds of strange piles scattered across
+Dialogue: 0,0:00:41.86,0:00:43.02,Default,,0,0,0,,the landscape
+Dialogue: 0,0:00:43.02,0:00:45.65,Default,,0,0,0,,But beneath those rocks is another world
+Dialogue: 0,0:00:45.65,0:00:50.02,Default,,0,0,0,,A world of bedrooms living rooms churches hotels
+Dialogue: 0,0:00:50.02,0:00:51.56,Default,,0,0,0,,tunnels and mines
+Dialogue: 0,0:00:51.56,0:00:54.27,Default,,0,0,0,,So why would anyone choose to live underground
+Dialogue: 0,0:00:54.27,0:00:56.62,Default,,0,0,0,,And what could possibly be valuable enough
+Dialogue: 0,0:00:56.62,0:00:59.05,Default,,0,0,0,,to make people build an entire town in one
+Dialogue: 0,0:00:59.05,0:01:01.70,Default,,0,0,0,,of the harshest environments in Australia
+Dialogue: 0,0:01:01.70,0:01:03.97,Default,,0,0,0,,The answer begins with something hidden beneath
+Dialogue: 0,0:01:03.97,0:01:04.92,Default,,0,0,0,,their feet
+Dialogue: 0,0:01:04.92,0:01:05.80,Default,,0,0,0,,Opal
+Dialogue: 0,0:01:05.80,0:01:08.16,Default,,0,0,0,,For more than a century people have come here
+Dialogue: 0,0:01:08.16,0:01:10.61,Default,,0,0,0,,searching for a stone that can turn an ordinary
+Dialogue: 0,0:01:10.61,0:01:12.65,Default,,0,0,0,,piece of rock into a fortune
+Dialogue: 0,0:01:12.65,0:01:15.27,Default,,0,0,0,,But the deeper you go into Coober Pedy the
+Dialogue: 0,0:01:15.27,0:01:17.67,Default,,0,0,0,,more you realize that this town was not built
+Dialogue: 0,0:01:17.67,0:01:19.45,Default,,0,0,0,,simply to find treasure
+Dialogue: 0,0:01:19.45,0:01:21.62,Default,,0,0,0,,It was built because living above the ground
+Dialogue: 0,0:01:21.62,0:01:23.36,Default,,0,0,0,,became too difficult
+Dialogue: 0,0:01:23.36,0:01:26.27,Default,,0,0,0,,During the Australian summer the desert outside
+Dialogue: 0,0:01:26.27,0:01:28.15,Default,,0,0,0,,can become brutally hot
+Dialogue: 0,0:01:28.15,0:01:31.27,Default,,0,0,0,,The sun beats directly onto the bare landscape
+Dialogue: 0,0:01:31.27,0:01:34.15,Default,,0,0,0,,There are almost no trees to provide shade
+Dialogue: 0,0:01:34.15,0:01:36.52,Default,,0,0,0,,There is very little vegetation
+Dialogue: 0,0:01:36.52,0:01:39.59,Default,,0,0,0,,And the ground itself seems to absorb the heat
+Dialogue: 0,0:01:39.59,0:01:42.09,Default,,0,0,0,,For someone living in a normal house keeping
+Dialogue: 0,0:01:42.09,0:01:44.47,Default,,0,0,0,,the inside comfortable can mean running air
+Dialogue: 0,0:01:44.47,0:01:46.19,Default,,0,0,0,,conditioning for hours
+Dialogue: 0,0:01:46.19,0:01:49.16,Default,,0,0,0,,But Coober Pedy discovered another solution
+Dialogue: 0,0:01:49.16,0:01:51.69,Default,,0,0,0,,Instead of fighting the desert from above they
+Dialogue: 0,0:01:51.69,0:01:52.80,Default,,0,0,0,,went below it
+Dialogue: 0,0:01:52.80,0:01:54.66,Default,,0,0,0,,Walk through the entrance of an underground
+Dialogue: 0,0:01:54.66,0:01:58.22,Default,,0,0,0,,home and the atmosphere changes almost immediately
+Dialogue: 0,0:01:58.22,0:02:00.90,Default,,0,0,0,,The bright Australian sun disappears
+Dialogue: 0,0:02:00.90,0:02:03.24,Default,,0,0,0,,The noise of the wind becomes distant
+Dialogue: 0,0:02:03.24,0:02:05.97,Default,,0,0,0,,The walls around you are not painted drywall
+Dialogue: 0,0:02:05.97,0:02:07.09,Default,,0,0,0,,They are rock
+Dialogue: 0,0:02:07.09,0:02:09.72,Default,,0,0,0,,The temperature becomes much more stable
+Dialogue: 0,0:02:09.72,0:02:12.33,Default,,0,0,0,,And suddenly the desert outside feels very
+Dialogue: 0,0:02:12.33,0:02:13.38,Default,,0,0,0,,far away
+Dialogue: 0,0:02:13.38,0:02:15.66,Default,,0,0,0,,This is what locals call a dugout
+Dialogue: 0,0:02:15.66,0:02:16.88,Default,,0,0,0,,Some are simple
+Dialogue: 0,0:02:16.88,0:02:19.22,Default,,0,0,0,,Others are surprisingly comfortable
+Dialogue: 0,0:02:19.22,0:02:22.79,Default,,0,0,0,,There can be bedrooms kitchens bathrooms living
+Dialogue: 0,0:02:22.79,0:02:26.12,Default,,0,0,0,,rooms and entire corridors inside the earth
+Dialogue: 0,0:02:26.12,0:02:28.29,Default,,0,0,0,,The strange thing is that underground living
+Dialogue: 0,0:02:28.29,0:02:31.11,Default,,0,0,0,,here does not feel like a survival shelter
+Dialogue: 0,0:02:31.11,0:02:33.84,Default,,0,0,0,,For many people it is simply home
+Dialogue: 0,0:02:33.84,0:02:36.20,Default,,0,0,0,,A child can grow up underground
+Dialogue: 0,0:02:36.20,0:02:38.67,Default,,0,0,0,,A family can eat dinner underground
+Dialogue: 0,0:02:38.67,0:02:41.33,Default,,0,0,0,,Someone can watch television underground
+Dialogue: 0,0:02:41.33,0:02:44.49,Default,,0,0,0,,And then when they step outside they are immediately
+Dialogue: 0,0:02:44.49,0:02:46.91,Default,,0,0,0,,surrounded by one of the harshest landscapes
+Dialogue: 0,0:02:46.91,0:02:47.97,Default,,0,0,0,,in the country
+Dialogue: 0,0:02:47.97,0:02:50.69,Default,,0,0,0,,That contrast is what makes Coober Pedy so
+Dialogue: 0,0:02:50.69,0:02:51.70,Default,,0,0,0,,unusual
+Dialogue: 0,0:02:51.70,0:02:53.58,Default,,0,0,0,,Above the ground is heat
+Dialogue: 0,0:02:53.58,0:02:55.55,Default,,0,0,0,,Below the ground is comfort
+Dialogue: 0,0:02:55.55,0:02:58.33,Default,,0,0,0,,But there is another reason this town exists
+Dialogue: 0,0:02:58.33,0:03:00.66,Default,,0,0,0,,Look across the landscape and you will notice
+Dialogue: 0,0:03:00.66,0:03:02.06,Default,,0,0,0,,something strange
+Dialogue: 0,0:03:02.06,0:03:04.55,Default,,0,0,0,,The ground is covered with piles of dirt and
+Dialogue: 0,0:03:04.55,0:03:05.52,Default,,0,0,0,,rocks
+Dialogue: 0,0:03:05.52,0:03:07.90,Default,,0,0,0,,At first they look like small hills
+Dialogue: 0,0:03:07.90,0:03:10.06,Default,,0,0,0,,But they are actually evidence of thousands
+Dialogue: 0,0:03:10.06,0:03:12.88,Default,,0,0,0,,of holes tunnels and mining claims
+Dialogue: 0,0:03:12.88,0:03:14.94,Default,,0,0,0,,People have been digging through this landscape
+Dialogue: 0,0:03:14.94,0:03:17.70,Default,,0,0,0,,for decades hoping to find opal
+Dialogue: 0,0:03:17.70,0:03:20.42,Default,,0,0,0,,And opal is not an ordinary gemstone
+Dialogue: 0,0:03:20.42,0:03:24.01,Default,,0,0,0,,Inside the right piece of rock flashes of red
+Dialogue: 0,0:03:24.01,0:03:26.99,Default,,0,0,0,,blue green and orange can appear when the stone
+Dialogue: 0,0:03:26.99,0:03:28.28,Default,,0,0,0,,catches the light
+Dialogue: 0,0:03:28.28,0:03:31.09,Default,,0,0,0,,One small discovery can be worth far more than
+Dialogue: 0,0:03:31.09,0:03:32.37,Default,,0,0,0,,the rock around it
+Dialogue: 0,0:03:32.37,0:03:35.05,Default,,0,0,0,,And that possibility has attracted people from
+Dialogue: 0,0:03:35.05,0:03:36.33,Default,,0,0,0,,around the world
+Dialogue: 0,0:03:36.33,0:03:38.72,Default,,0,0,0,,This is where the story gets interesting
+Dialogue: 0,0:03:38.72,0:03:41.70,Default,,0,0,0,,Because Coober Pedy was built around a gamble
+Dialogue: 0,0:03:41.70,0:03:43.99,Default,,0,0,0,,You can spend days digging and find almost
+Dialogue: 0,0:03:43.99,0:03:44.80,Default,,0,0,0,,nothing
+Dialogue: 0,0:03:44.80,0:03:46.84,Default,,0,0,0,,You can spend weeks searching through rock
+Dialogue: 0,0:03:46.84,0:03:49.20,Default,,0,0,0,,and walk away with dust on your clothes and
+Dialogue: 0,0:03:49.20,0:03:50.65,Default,,0,0,0,,nothing in your pocket
+Dialogue: 0,0:03:50.65,0:03:52.98,Default,,0,0,0,,Or you can make one discovery that changes
+Dialogue: 0,0:03:52.98,0:03:53.90,Default,,0,0,0,,everything
+Dialogue: 0,0:03:53.90,0:03:56.73,Default,,0,0,0,,That uncertainty became part of the culture
+Dialogue: 0,0:03:56.73,0:03:59.16,Default,,0,0,0,,People weren't simply digging holes
+Dialogue: 0,0:03:59.16,0:04:01.30,Default,,0,0,0,,They were chasing the possibility that the
+Dialogue: 0,0:04:01.30,0:04:03.58,Default,,0,0,0,,next piece of rock might contain something
+Dialogue: 0,0:04:03.58,0:04:04.78,Default,,0,0,0,,extraordinary
+Dialogue: 0,0:04:04.78,0:04:07.15,Default,,0,0,0,,And some people even found opal while digging
+Dialogue: 0,0:04:07.15,0:04:08.47,Default,,0,0,0,,their own homes
+Dialogue: 0,0:04:08.47,0:04:09.81,Default,,0,0,0,,Imagine that
+Dialogue: 0,0:04:09.81,0:04:11.90,Default,,0,0,0,,You begin digging into the hillside because
+Dialogue: 0,0:04:11.90,0:04:13.90,Default,,0,0,0,,you want a cooler place to live
+Dialogue: 0,0:04:13.90,0:04:16.26,Default,,0,0,0,,And somewhere inside the wall you discover
+Dialogue: 0,0:04:16.26,0:04:18.78,Default,,0,0,0,,the reason the entire town exists
+Dialogue: 0,0:04:18.78,0:04:21.62,Default,,0,0,0,,But mining here has never been an easy life
+Dialogue: 0,0:04:21.62,0:04:23.56,Default,,0,0,0,,The desert is isolated
+Dialogue: 0,0:04:23.56,0:04:25.38,Default,,0,0,0,,The work is dangerous
+Dialogue: 0,0:04:25.38,0:04:27.09,Default,,0,0,0,,The heat is exhausting
+Dialogue: 0,0:04:27.09,0:04:30.41,Default,,0,0,0,,And finding valuable opal is never guaranteed
+Dialogue: 0,0:04:30.41,0:04:32.85,Default,,0,0,0,,There is no promise that tomorrow will be better
+Dialogue: 0,0:04:32.85,0:04:33.80,Default,,0,0,0,,than today
+Dialogue: 0,0:04:33.80,0:04:35.45,Default,,0,0,0,,Yet people keep coming
+Dialogue: 0,0:04:35.45,0:04:37.05,Default,,0,0,0,,Some are chasing money
+Dialogue: 0,0:04:37.05,0:04:38.92,Default,,0,0,0,,Some are chasing adventure
+Dialogue: 0,0:04:38.92,0:04:41.15,Default,,0,0,0,,Some simply become attached to the strange
+Dialogue: 0,0:04:41.15,0:04:42.72,Default,,0,0,0,,life of the outback
+Dialogue: 0,0:04:42.72,0:04:45.35,Default,,0,0,0,,And eventually Coober Pedy becomes more than
+Dialogue: 0,0:04:45.35,0:04:46.63,Default,,0,0,0,,a mining town
+Dialogue: 0,0:04:46.63,0:04:48.02,Default,,0,0,0,,It becomes home
+Dialogue: 0,0:04:48.02,0:04:50.12,Default,,0,0,0,,Walk through the underground areas and you
+Dialogue: 0,0:04:50.12,0:04:53.37,Default,,0,0,0,,begin to see just how far this idea has gone
+Dialogue: 0,0:04:53.37,0:04:55.31,Default,,0,0,0,,There are underground churches
+Dialogue: 0,0:04:55.31,0:04:57.09,Default,,0,0,0,,Underground accommodation
+Dialogue: 0,0:04:57.09,0:04:58.84,Default,,0,0,0,,Underground businesses
+Dialogue: 0,0:04:58.84,0:05:01.27,Default,,0,0,0,,And spaces where people can escape the heat
+Dialogue: 0,0:05:01.27,0:05:04.10,Default,,0,0,0,,without constantly depending on air conditioning
+Dialogue: 0,0:05:04.10,0:05:07.33,Default,,0,0,0,,The earth itself becomes part of the architecture
+Dialogue: 0,0:05:07.33,0:05:09.63,Default,,0,0,0,,The walls are not hiding the rock
+Dialogue: 0,0:05:09.63,0:05:11.50,Default,,0,0,0,,The rock is the design
+Dialogue: 0,0:05:11.50,0:05:14.02,Default,,0,0,0,,And there is something else you might not expect
+Dialogue: 0,0:05:14.02,0:05:15.34,Default,,0,0,0,,The darkness
+Dialogue: 0,0:05:15.34,0:05:18.31,Default,,0,0,0,,An underground home can have very few or even
+Dialogue: 0,0:05:18.31,0:05:20.16,Default,,0,0,0,,no conventional windows
+Dialogue: 0,0:05:20.16,0:05:22.74,Default,,0,0,0,,Turn the lights off and the darkness becomes
+Dialogue: 0,0:05:22.74,0:05:24.09,Default,,0,0,0,,almost complete
+Dialogue: 0,0:05:24.09,0:05:27.09,Default,,0,0,0,,For a child growing up here this is normal
+Dialogue: 0,0:05:27.09,0:05:29.42,Default,,0,0,0,,Their home is beneath the surface
+Dialogue: 0,0:05:29.42,0:05:31.42,Default,,0,0,0,,Their playground is the desert
+Dialogue: 0,0:05:31.42,0:05:33.87,Default,,0,0,0,,Their town is surrounded by mine shafts and
+Dialogue: 0,0:05:33.87,0:05:35.28,Default,,0,0,0,,piles of earth
+Dialogue: 0,0:05:35.28,0:05:37.46,Default,,0,0,0,,And their idea of a normal neighborhood is
+Dialogue: 0,0:05:37.46,0:05:39.51,Default,,0,0,0,,completely different from yours
+Dialogue: 0,0:05:39.51,0:05:41.28,Default,,0,0,0,,But children still play
+Dialogue: 0,0:05:41.28,0:05:42.91,Default,,0,0,0,,Families still meet
+Dialogue: 0,0:05:42.91,0:05:44.74,Default,,0,0,0,,People still go to school
+Dialogue: 0,0:05:44.74,0:05:47.41,Default,,0,0,0,,Cars still travel through the dusty streets
+Dialogue: 0,0:05:47.41,0:05:49.03,Default,,0,0,0,,And life continues
+Dialogue: 0,0:05:49.03,0:05:51.17,Default,,0,0,0,,That is one of the most important things about
+Dialogue: 0,0:05:51.17,0:05:52.64,Default,,0,0,0,,extreme places
+Dialogue: 0,0:05:52.64,0:05:54.76,Default,,0,0,0,,The people who live there rarely think of their
+Dialogue: 0,0:05:54.76,0:05:57.37,Default,,0,0,0,,lives as one endless survival story
+Dialogue: 0,0:05:57.37,0:05:59.76,Default,,0,0,0,,For them it is simply Tuesday
+Dialogue: 0,0:05:59.76,0:06:00.78,Default,,0,0,0,,They wake up
+Dialogue: 0,0:06:00.78,0:06:01.82,Default,,0,0,0,,They work
+Dialogue: 0,0:06:01.82,0:06:02.76,Default,,0,0,0,,They eat
+Dialogue: 0,0:06:02.76,0:06:04.53,Default,,0,0,0,,They talk to their families
+Dialogue: 0,0:06:04.53,0:06:05.94,Default,,0,0,0,,They go outside
+Dialogue: 0,0:06:05.94,0:06:07.07,Default,,0,0,0,,They come home
+Dialogue: 0,0:06:07.07,0:06:09.31,Default,,0,0,0,,The extreme environment becomes part of the
+Dialogue: 0,0:06:09.31,0:06:10.45,Default,,0,0,0,,background
+Dialogue: 0,0:06:10.45,0:06:14.13,Default,,0,0,0,,And perhaps that is why Coober Pedy is so fascinating
+Dialogue: 0,0:06:14.13,0:06:16.80,Default,,0,0,0,,It shows us that humans do not always conquer
+Dialogue: 0,0:06:16.80,0:06:18.46,Default,,0,0,0,,difficult environments
+Dialogue: 0,0:06:18.46,0:06:20.34,Default,,0,0,0,,Sometimes we adapt to them
+Dialogue: 0,0:06:20.34,0:06:22.89,Default,,0,0,0,,Instead of making the desert cooler they moved
+Dialogue: 0,0:06:22.89,0:06:24.44,Default,,0,0,0,,their homes underground
+Dialogue: 0,0:06:24.44,0:06:26.73,Default,,0,0,0,,Instead of covering the landscape with huge
+Dialogue: 0,0:06:26.73,0:06:28.77,Default,,0,0,0,,buildings they carved into it
+Dialogue: 0,0:06:28.77,0:06:31.21,Default,,0,0,0,,Instead of giving up when the environment became
+Dialogue: 0,0:06:31.21,0:06:33.99,Default,,0,0,0,,difficult they found a way to make the environment
+Dialogue: 0,0:06:33.99,0:06:35.01,Default,,0,0,0,,work for them
+Dialogue: 0,0:06:35.01,0:06:37.03,Default,,0,0,0,,But life here is not perfect
+Dialogue: 0,0:06:37.03,0:06:39.52,Default,,0,0,0,,Living in a remote desert community comes with
+Dialogue: 0,0:06:39.52,0:06:41.03,Default,,0,0,0,,real challenges
+Dialogue: 0,0:06:41.03,0:06:42.52,Default,,0,0,0,,Distance matters
+Dialogue: 0,0:06:42.52,0:06:44.10,Default,,0,0,0,,Services matter
+Dialogue: 0,0:06:44.10,0:06:45.66,Default,,0,0,0,,Utilities matter
+Dialogue: 0,0:06:45.66,0:06:48.21,Default,,0,0,0,,A house can be comfortable underground but
+Dialogue: 0,0:06:48.21,0:06:50.57,Default,,0,0,0,,the town still depends on infrastructure that
+Dialogue: 0,0:06:50.57,0:06:53.34,Default,,0,0,0,,has to survive the same harsh environment
+Dialogue: 0,0:06:53.34,0:06:55.95,Default,,0,0,0,,And some residents have faced serious problems
+Dialogue: 0,0:06:55.95,0:06:59.17,Default,,0,0,0,,with housing power and utility costs
+Dialogue: 0,0:06:59.17,0:07:02.20,Default,,0,0,0,,For vulnerable families the beauty of the underground
+Dialogue: 0,0:07:02.20,0:07:04.82,Default,,0,0,0,,lifestyle does not erase the difficulties of
+Dialogue: 0,0:07:04.82,0:07:06.80,Default,,0,0,0,,living in an isolated town
+Dialogue: 0,0:07:06.80,0:07:09.74,Default,,0,0,0,,This is the side of Coober Pedy that photographs
+Dialogue: 0,0:07:09.74,0:07:11.24,Default,,0,0,0,,don't always show
+Dialogue: 0,0:07:11.24,0:07:13.85,Default,,0,0,0,,The strange houses make a great story
+Dialogue: 0,0:07:13.85,0:07:16.02,Default,,0,0,0,,The opals make an even better one
+Dialogue: 0,0:07:16.02,0:07:18.34,Default,,0,0,0,,But behind them are real people trying to make
+Dialogue: 0,0:07:18.34,0:07:20.66,Default,,0,0,0,,a living in a place where almost everything
+Dialogue: 0,0:07:20.66,0:07:22.32,Default,,0,0,0,,is harder than it looks
+Dialogue: 0,0:07:22.32,0:07:24.17,Default,,0,0,0,,And then there is the landscape
+Dialogue: 0,0:07:24.17,0:07:27.27,Default,,0,0,0,,Leave the town and the world becomes enormous
+Dialogue: 0,0:07:27.27,0:07:29.62,Default,,0,0,0,,There are no crowded city streets
+Dialogue: 0,0:07:29.62,0:07:30.92,Default,,0,0,0,,No towers
+Dialogue: 0,0:07:30.92,0:07:32.59,Default,,0,0,0,,No endless traffic
+Dialogue: 0,0:07:32.59,0:07:35.30,Default,,0,0,0,,Just open Australian outback stretching toward
+Dialogue: 0,0:07:35.30,0:07:36.44,Default,,0,0,0,,the horizon
+Dialogue: 0,0:07:36.44,0:07:39.13,Default,,0,0,0,,The landscape around Coober Pedy can look almost
+Dialogue: 0,0:07:39.13,0:07:39.95,Default,,0,0,0,,lunar
+Dialogue: 0,0:07:39.95,0:07:42.14,Default,,0,0,0,,The ground is scarred by mining
+Dialogue: 0,0:07:42.14,0:07:44.52,Default,,0,0,0,,The colors change with the sunlight
+Dialogue: 0,0:07:44.52,0:07:47.26,Default,,0,0,0,,And at sunset the empty horizon can become
+Dialogue: 0,0:07:47.26,0:07:49.77,Default,,0,0,0,,one of the most beautiful parts of the entire
+Dialogue: 0,0:07:49.77,0:07:51.02,Default,,0,0,0,,experience
+Dialogue: 0,0:07:51.02,0:07:53.53,Default,,0,0,0,,This is the strange contradiction of Coober
+Dialogue: 0,0:07:53.53,0:07:54.49,Default,,0,0,0,,Pedy
+Dialogue: 0,0:07:54.49,0:07:56.21,Default,,0,0,0,,The place looks harsh
+Dialogue: 0,0:07:56.21,0:07:58.65,Default,,0,0,0,,But the people who live here often see beauty
+Dialogue: 0,0:07:58.65,0:08:00.38,Default,,0,0,0,,that outsiders miss
+Dialogue: 0,0:08:00.38,0:08:01.99,Default,,0,0,0,,They see the sunset
+Dialogue: 0,0:08:01.99,0:08:03.49,Default,,0,0,0,,They see the stars
+Dialogue: 0,0:08:03.49,0:08:05.89,Default,,0,0,0,,They see the freedom of open space
+Dialogue: 0,0:08:05.89,0:08:08.28,Default,,0,0,0,,They see a community where people from very
+Dialogue: 0,0:08:08.28,0:08:11.06,Default,,0,0,0,,different backgrounds have built lives together
+Dialogue: 0,0:08:11.06,0:08:13.93,Default,,0,0,0,,And they see the underground homes not as caves
+Dialogue: 0,0:08:13.93,0:08:15.95,Default,,0,0,0,,but as something uniquely theirs
+Dialogue: 0,0:08:15.95,0:08:18.38,Default,,0,0,0,,For more than a hundred years people have come
+Dialogue: 0,0:08:18.38,0:08:19.99,Default,,0,0,0,,here searching for opal
+Dialogue: 0,0:08:19.99,0:08:21.49,Default,,0,0,0,,Some became rich
+Dialogue: 0,0:08:21.49,0:08:22.88,Default,,0,0,0,,Many did not
+Dialogue: 0,0:08:22.88,0:08:23.99,Default,,0,0,0,,Some left
+Dialogue: 0,0:08:23.99,0:08:25.96,Default,,0,0,0,,Others stayed for decades
+Dialogue: 0,0:08:25.96,0:08:28.54,Default,,0,0,0,,And that raises an even bigger question
+Dialogue: 0,0:08:28.54,0:08:31.47,Default,,0,0,0,,What makes a person stay in a place like this
+Dialogue: 0,0:08:31.47,0:08:33.97,Default,,0,0,0,,Maybe it is the possibility of finding something
+Dialogue: 0,0:08:33.97,0:08:34.96,Default,,0,0,0,,valuable
+Dialogue: 0,0:08:34.96,0:08:36.59,Default,,0,0,0,,Maybe it is the freedom
+Dialogue: 0,0:08:36.59,0:08:38.36,Default,,0,0,0,,Maybe it is the community
+Dialogue: 0,0:08:38.36,0:08:40.54,Default,,0,0,0,,Maybe it is simply the feeling that Coober
+Dialogue: 0,0:08:40.54,0:08:43.06,Default,,0,0,0,,Pedy is unlike anywhere else
+Dialogue: 0,0:08:43.06,0:08:45.67,Default,,0,0,0,,Because once you have lived underground worked
+Dialogue: 0,0:08:45.67,0:08:48.18,Default,,0,0,0,,the opal fields and watched the desert change
+Dialogue: 0,0:08:48.18,0:08:51.29,Default,,0,0,0,,color at sunset leaving might not be as easy
+Dialogue: 0,0:08:51.29,0:08:52.54,Default,,0,0,0,,as it sounds
+Dialogue: 0,0:08:52.54,0:08:54.78,Default,,0,0,0,,And the next generation is changing the town
+Dialogue: 0,0:08:54.78,0:08:55.52,Default,,0,0,0,,again
+Dialogue: 0,0:08:55.52,0:08:58.65,Default,,0,0,0,,The future of Coober Pedy cannot depend forever
+Dialogue: 0,0:08:58.65,0:09:00.77,Default,,0,0,0,,on the same dream that brought miners here
+Dialogue: 0,0:09:00.77,0:09:02.14,Default,,0,0,0,,generations ago
+Dialogue: 0,0:09:02.14,0:09:04.42,Default,,0,0,0,,The opal industry has changed
+Dialogue: 0,0:09:04.42,0:09:06.35,Default,,0,0,0,,Technology has changed
+Dialogue: 0,0:09:06.35,0:09:08.84,Default,,0,0,0,,Tourism has become more important
+Dialogue: 0,0:09:08.84,0:09:11.57,Default,,0,0,0,,And the strange underground lifestyle has become
+Dialogue: 0,0:09:11.57,0:09:13.70,Default,,0,0,0,,one of the reasons people around the world
+Dialogue: 0,0:09:13.70,0:09:14.84,Default,,0,0,0,,want to visit
+Dialogue: 0,0:09:14.84,0:09:16.90,Default,,0,0,0,,The town that was once built around people
+Dialogue: 0,0:09:16.90,0:09:19.61,Default,,0,0,0,,searching for treasure is now also attracting
+Dialogue: 0,0:09:19.61,0:09:21.84,Default,,0,0,0,,people who want to understand a completely
+Dialogue: 0,0:09:21.84,0:09:23.36,Default,,0,0,0,,different way of living
+Dialogue: 0,0:09:23.36,0:09:25.92,Default,,0,0,0,,But perhaps the most powerful part of Coober
+Dialogue: 0,0:09:25.92,0:09:28.00,Default,,0,0,0,,Pedy is not the opals
+Dialogue: 0,0:09:28.00,0:09:30.42,Default,,0,0,0,,It is the idea behind the town
+Dialogue: 0,0:09:30.42,0:09:33.11,Default,,0,0,0,,When the environment became too hot people
+Dialogue: 0,0:09:33.11,0:09:34.88,Default,,0,0,0,,did not simply surrender
+Dialogue: 0,0:09:34.88,0:09:36.79,Default,,0,0,0,,They changed the way they lived
+Dialogue: 0,0:09:36.79,0:09:39.32,Default,,0,0,0,,When the surface became uncomfortable they
+Dialogue: 0,0:09:39.32,0:09:40.60,Default,,0,0,0,,went underground
+Dialogue: 0,0:09:40.60,0:09:42.97,Default,,0,0,0,,When the landscape offered almost nothing they
+Dialogue: 0,0:09:42.97,0:09:44.27,Default,,0,0,0,,searched beneath it
+Dialogue: 0,0:09:44.27,0:09:47.24,Default,,0,0,0,,And when the town looked too isolated to survive
+Dialogue: 0,0:09:47.24,0:09:49.39,Default,,0,0,0,,people built a community anyway
+Dialogue: 0,0:09:49.39,0:09:51.53,Default,,0,0,0,,That is what extreme environments can teach
+Dialogue: 0,0:09:51.53,0:09:52.25,Default,,0,0,0,,us
+Dialogue: 0,0:09:52.25,0:09:55.32,Default,,0,0,0,,Human survival is not always about being stronger
+Dialogue: 0,0:09:55.32,0:09:56.38,Default,,0,0,0,,than nature
+Dialogue: 0,0:09:56.38,0:09:58.65,Default,,0,0,0,,Sometimes it is about understanding nature
+Dialogue: 0,0:09:58.65,0:10:00.21,Default,,0,0,0,,well enough to adapt
+Dialogue: 0,0:10:00.21,0:10:03.21,Default,,0,0,0,,The desert did not change for Coober Pedy
+Dialogue: 0,0:10:03.21,0:10:05.32,Default,,0,0,0,,The people changed themselves
+Dialogue: 0,0:10:05.32,0:10:07.56,Default,,0,0,0,,So the next time you see a photograph of the
+Dialogue: 0,0:10:07.56,0:10:10.78,Default,,0,0,0,,Australian outback remember that the most interesting
+Dialogue: 0,0:10:10.78,0:10:13.18,Default,,0,0,0,,part might not be what you can see
+Dialogue: 0,0:10:13.18,0:10:15.50,Default,,0,0,0,,Because somewhere beneath that red and dusty
+Dialogue: 0,0:10:15.50,0:10:18.31,Default,,0,0,0,,surface people may be sitting in a comfortable
+Dialogue: 0,0:10:18.31,0:10:19.35,Default,,0,0,0,,living room
+Dialogue: 0,0:10:19.35,0:10:21.48,Default,,0,0,0,,A family may be eating dinner
+Dialogue: 0,0:10:21.48,0:10:23.42,Default,,0,0,0,,A child may be sleeping
+Dialogue: 0,0:10:23.42,0:10:25.70,Default,,0,0,0,,A miner may still be searching for a flash
+Dialogue: 0,0:10:25.70,0:10:28.06,Default,,0,0,0,,of color inside a piece of rock
+Dialogue: 0,0:10:28.06,0:10:31.24,Default,,0,0,0,,And above them the desert sun is still burning
+Dialogue: 0,0:10:31.24,0:10:32.99,Default,,0,0,0,,This is Coober Pedy
+Dialogue: 0,0:10:32.99,0:10:35.51,Default,,0,0,0,,A town where people went underground to survive
+Dialogue: 0,0:10:35.51,0:10:36.38,Default,,0,0,0,,the heat
+Dialogue: 0,0:10:36.38,0:10:38.99,Default,,0,0,0,,A town built around a gemstone hidden inside
+Dialogue: 0,0:10:38.99,0:10:39.91,Default,,0,0,0,,the earth
+Dialogue: 0,0:10:39.91,0:10:42.51,Default,,0,0,0,,And a place that proves that sometimes the
+Dialogue: 0,0:10:42.51,0:10:45.24,Default,,0,0,0,,strangest homes on Earth are created not because
+Dialogue: 0,0:10:45.24,0:10:47.87,Default,,0,0,0,,people want to escape their environment but
+Dialogue: 0,0:10:47.87,0:10:49.51,Default,,0,0,0,,because they have learned how to live with
+Dialogue: 0,0:10:49.51,0:10:50.06,Default,,0,0,0,,it
+Dialogue: 0,0:10:50.06,0:10:52.01,Default,,0,0,0,,This is Extreme Earth Life
+Dialogue: 0,0:10:52.01,0:10:53.41,Default,,0,0,0,,Life Beyond the Limits
