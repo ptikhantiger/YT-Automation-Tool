@@ -1,19 +1,15 @@
 {
   "scenes": 52,
-  "picked": 50,
-  "empty": [
-    2,
-    21
-  ],
+  "picked": 52,
+  "empty": [],
   "soft_scenes": 0,
-  "keyword_only_scenes": 24,
-  "ai_scenes": 28,
+  "keyword_only_scenes": 26,
+  "ai_scenes": 29,
   "weak_scene_share": 0.5,
   "llm_down": true,
-  "minutes": 116.4,
+  "minutes": 6.9,
   "needs_review": true,
   "reasons": [
-    "2 scene(s) have no clip",
     "Gemini quota ran out; some scenes matched by keywords only",
     "50% of scenes are weak matches (over 25%)"
   ]
