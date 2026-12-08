@@ -1,0 +1,463 @@
+﻿[Script Info]
+Title: Captions
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,80,80,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.56,Default,,0,0,0,,Imagine waking up tomorrow and discovering
+Dialogue: 0,0:00:02.56,0:00:04.99,Default,,0,0,0,,that your town receives almost twelve meters
+Dialogue: 0,0:00:04.99,0:00:06.48,Default,,0,0,0,,of rain every year
+Dialogue: 0,0:00:06.48,0:00:08.49,Default,,0,0,0,,Not twelve meters of snow
+Dialogue: 0,0:00:08.49,0:00:11.37,Default,,0,0,0,,Not twelve meters of water over a century
+Dialogue: 0,0:00:11.37,0:00:13.52,Default,,0,0,0,,Almost twelve meters of rain
+Dialogue: 0,0:00:13.52,0:00:16.16,Default,,0,0,0,,Now imagine trying to raise children here
+Dialogue: 0,0:00:16.16,0:00:17.40,Default,,0,0,0,,Going to school
+Dialogue: 0,0:00:17.40,0:00:18.61,Default,,0,0,0,,Growing food
+Dialogue: 0,0:00:18.61,0:00:20.12,Default,,0,0,0,,Crossing rivers
+Dialogue: 0,0:00:20.12,0:00:21.58,Default,,0,0,0,,Protecting your home
+Dialogue: 0,0:00:21.58,0:00:23.27,Default,,0,0,0,,Keeping your clothes dry
+Dialogue: 0,0:00:23.27,0:00:26.08,Default,,0,0,0,,And somehow living a completely normal life
+Dialogue: 0,0:00:26.08,0:00:27.80,Default,,0,0,0,,This place exists
+Dialogue: 0,0:00:27.80,0:00:29.52,Default,,0,0,0,,It is called Mawsynram
+Dialogue: 0,0:00:29.52,0:00:32.63,Default,,0,0,0,,Hidden in the Khasi Hills of Meghalaya in northeastern
+Dialogue: 0,0:00:32.63,0:00:35.83,Default,,0,0,0,,India Mawsynram is known for receiving more
+Dialogue: 0,0:00:35.83,0:00:38.98,Default,,0,0,0,,rainfall than almost anywhere else on Earth
+Dialogue: 0,0:00:38.98,0:00:41.83,Default,,0,0,0,,NASA records an average annual rainfall of
+Dialogue: 0,0:00:41.83,0:00:44.77,Default,,0,0,0,,about 11.87 meters here
+Dialogue: 0,0:00:44.77,0:00:47.66,Default,,0,0,0,,And during extreme periods the amount can become
+Dialogue: 0,0:00:47.66,0:00:50.02,Default,,0,0,0,,almost impossible to imagine
+Dialogue: 0,0:00:50.02,0:00:54.37,Default,,0,0,0,,In 1985 more than 25 meters of rain was recorded
+Dialogue: 0,0:00:54.37,0:00:55.73,Default,,0,0,0,,in a single year
+Dialogue: 0,0:00:55.73,0:00:57.49,Default,,0,0,0,,But here's the strange part
+Dialogue: 0,0:00:57.49,0:00:59.59,Default,,0,0,0,,People don't run away from the rain
+Dialogue: 0,0:00:59.59,0:01:01.26,Default,,0,0,0,,They have learned to live with it
+Dialogue: 0,0:01:01.26,0:01:03.70,Default,,0,0,0,,And once you see how they do it you realize
+Dialogue: 0,0:01:03.70,0:01:06.23,Default,,0,0,0,,that the real story of Mawsynram isn't about
+Dialogue: 0,0:01:06.23,0:01:06.97,Default,,0,0,0,,rain
+Dialogue: 0,0:01:06.97,0:01:08.79,Default,,0,0,0,,It's about adaptation
+Dialogue: 0,0:01:08.79,0:01:11.54,Default,,0,0,0,,THE MORNING THE CLOUDS ARRIVE The first thing
+Dialogue: 0,0:01:11.54,0:01:14.56,Default,,0,0,0,,you notice in Mawsynram is not the buildings
+Dialogue: 0,0:01:14.56,0:01:15.90,Default,,0,0,0,,It is the sky
+Dialogue: 0,0:01:15.90,0:01:17.99,Default,,0,0,0,,Clouds move across the hills
+Dialogue: 0,0:01:17.99,0:01:20.16,Default,,0,0,0,,Mist hangs between the valleys
+Dialogue: 0,0:01:20.16,0:01:22.65,Default,,0,0,0,,Water runs down rocks and roads
+Dialogue: 0,0:01:22.65,0:01:25.12,Default,,0,0,0,,And when the monsoon arrives the landscape
+Dialogue: 0,0:01:25.12,0:01:27.23,Default,,0,0,0,,can transform within minutes
+Dialogue: 0,0:01:27.23,0:01:29.76,Default,,0,0,0,,For someone visiting from a dry city it can
+Dialogue: 0,0:01:29.76,0:01:31.92,Default,,0,0,0,,feel like the weather has taken control of
+Dialogue: 0,0:01:31.92,0:01:32.86,Default,,0,0,0,,everything
+Dialogue: 0,0:01:32.86,0:01:35.48,Default,,0,0,0,,But for the people who live here rain is part
+Dialogue: 0,0:01:35.48,0:01:36.61,Default,,0,0,0,,of the calendar
+Dialogue: 0,0:01:36.61,0:01:38.72,Default,,0,0,0,,It decides when crops grow
+Dialogue: 0,0:01:38.72,0:01:40.34,Default,,0,0,0,,It changes roads
+Dialogue: 0,0:01:40.34,0:01:41.95,Default,,0,0,0,,It fills streams
+Dialogue: 0,0:01:41.95,0:01:43.80,Default,,0,0,0,,It creates waterfalls
+Dialogue: 0,0:01:43.80,0:01:46.05,Default,,0,0,0,,It determines what people wear and how they
+Dialogue: 0,0:01:46.05,0:01:47.45,Default,,0,0,0,,build their homes
+Dialogue: 0,0:01:47.45,0:01:49.59,Default,,0,0,0,,Children learn this from the beginning
+Dialogue: 0,0:01:49.59,0:01:51.56,Default,,0,0,0,,Rain isn't an emergency
+Dialogue: 0,0:01:51.56,0:01:52.90,Default,,0,0,0,,Rain is life
+Dialogue: 0,0:01:52.90,0:01:54.37,Default,,0,0,0,,But there is a problem
+Dialogue: 0,0:01:54.37,0:01:56.86,Default,,0,0,0,,When you receive enormous amounts of water
+Dialogue: 0,0:01:56.86,0:01:58.83,Default,,0,0,0,,you might think the biggest problem would be
+Dialogue: 0,0:01:58.83,0:02:00.33,Default,,0,0,0,,getting enough water
+Dialogue: 0,0:02:00.33,0:02:01.33,Default,,0,0,0,,It isn't
+Dialogue: 0,0:02:01.33,0:02:03.76,Default,,0,0,0,,The problem can be controlling all of it
+Dialogue: 0,0:02:03.76,0:02:06.56,Default,,0,0,0,,WATER EVERYWHERE BUT NOT ALWAYS WHERE YOU NEED
+Dialogue: 0,0:02:06.56,0:02:09.62,Default,,0,0,0,,IT Imagine standing outside during a powerful
+Dialogue: 0,0:02:09.62,0:02:10.99,Default,,0,0,0,,monsoon storm
+Dialogue: 0,0:02:10.99,0:02:12.99,Default,,0,0,0,,Water is falling everywhere
+Dialogue: 0,0:02:12.99,0:02:14.84,Default,,0,0,0,,Streams become rivers
+Dialogue: 0,0:02:14.84,0:02:16.72,Default,,0,0,0,,Roads become channels
+Dialogue: 0,0:02:16.72,0:02:18.86,Default,,0,0,0,,Water rushes down hillsides
+Dialogue: 0,0:02:18.86,0:02:21.74,Default,,0,0,0,,And yet when the rain stops people can still
+Dialogue: 0,0:02:21.74,0:02:24.01,Default,,0,0,0,,face the challenge of storing enough water
+Dialogue: 0,0:02:24.01,0:02:25.01,Default,,0,0,0,,for later
+Dialogue: 0,0:02:25.01,0:02:26.74,Default,,0,0,0,,That sounds impossible
+Dialogue: 0,0:02:26.74,0:02:29.04,Default,,0,0,0,,How can a place famous for having too much
+Dialogue: 0,0:02:29.04,0:02:31.09,Default,,0,0,0,,water have problems with water
+Dialogue: 0,0:02:31.09,0:02:33.65,Default,,0,0,0,,Because rainfall doesn't automatically become
+Dialogue: 0,0:02:33.65,0:02:35.43,Default,,0,0,0,,usable drinking water
+Dialogue: 0,0:02:35.43,0:02:37.06,Default,,0,0,0,,It has to be captured
+Dialogue: 0,0:02:37.06,0:02:38.04,Default,,0,0,0,,Stored
+Dialogue: 0,0:02:38.04,0:02:39.08,Default,,0,0,0,,Managed
+Dialogue: 0,0:02:39.08,0:02:40.13,Default,,0,0,0,,Protected
+Dialogue: 0,0:02:40.13,0:02:42.86,Default,,0,0,0,,And when huge amounts of rain fall quickly
+Dialogue: 0,0:02:42.86,0:02:45.00,Default,,0,0,0,,much of it simply runs downhill
+Dialogue: 0,0:02:45.00,0:02:47.10,Default,,0,0,0,,This is one of the great contradictions of
+Dialogue: 0,0:02:47.10,0:02:48.18,Default,,0,0,0,,Mawsynram
+Dialogue: 0,0:02:48.18,0:02:50.40,Default,,0,0,0,,The wettest place on Earth can still teach
+Dialogue: 0,0:02:50.40,0:02:52.47,Default,,0,0,0,,you that water is something you cannot take
+Dialogue: 0,0:02:52.47,0:02:53.50,Default,,0,0,0,,for granted
+Dialogue: 0,0:02:53.50,0:02:56.84,Default,,0,0,0,,THE ROOF HAS A JOB Now look at the homes
+Dialogue: 0,0:02:56.84,0:02:59.34,Default,,0,0,0,,In a place with this much rainfall the roof
+Dialogue: 0,0:02:59.34,0:03:01.23,Default,,0,0,0,,isn't just part of the house
+Dialogue: 0,0:03:01.23,0:03:02.91,Default,,0,0,0,,The roof is protection
+Dialogue: 0,0:03:02.91,0:03:06.02,Default,,0,0,0,,A bad roof can turn a storm into a disaster
+Dialogue: 0,0:03:06.02,0:03:07.83,Default,,0,0,0,,Rain hits it for hours
+Dialogue: 0,0:03:07.83,0:03:10.40,Default,,0,0,0,,Sometimes the sound becomes so intense that
+Dialogue: 0,0:03:10.40,0:03:12.90,Default,,0,0,0,,traditional homes have used materials such
+Dialogue: 0,0:03:12.90,0:03:14.95,Default,,0,0,0,,as grass to soften the noise
+Dialogue: 0,0:03:14.95,0:03:17.02,Default,,0,0,0,,Every part of the building has to deal with
+Dialogue: 0,0:03:17.02,0:03:17.90,Default,,0,0,0,,water
+Dialogue: 0,0:03:17.90,0:03:18.91,Default,,0,0,0,,Walls
+Dialogue: 0,0:03:18.91,0:03:19.98,Default,,0,0,0,,Roofs
+Dialogue: 0,0:03:19.98,0:03:21.04,Default,,0,0,0,,Paths
+Dialogue: 0,0:03:21.04,0:03:22.12,Default,,0,0,0,,Drainage
+Dialogue: 0,0:03:22.12,0:03:23.08,Default,,0,0,0,,Doors
+Dialogue: 0,0:03:23.08,0:03:25.75,Default,,0,0,0,,Even the way people move around outside changes
+Dialogue: 0,0:03:25.75,0:03:27.62,Default,,0,0,0,,when the rain becomes extreme
+Dialogue: 0,0:03:27.62,0:03:29.61,Default,,0,0,0,,And then there is something that looks almost
+Dialogue: 0,0:03:29.61,0:03:32.90,Default,,0,0,0,,primitive but is actually incredibly practical
+Dialogue: 0,0:03:32.90,0:03:34.09,Default,,0,0,0,,The umbrella
+Dialogue: 0,0:03:34.09,0:03:36.37,Default,,0,0,0,,Not the small umbrella you might carry through
+Dialogue: 0,0:03:36.37,0:03:37.29,Default,,0,0,0,,a city
+Dialogue: 0,0:03:37.29,0:03:40.20,Default,,0,0,0,,A traditional Khasi rain shield can cover much
+Dialogue: 0,0:03:40.20,0:03:41.41,Default,,0,0,0,,more of the body
+Dialogue: 0,0:03:41.41,0:03:44.11,Default,,0,0,0,,Known as a knup it is made from local natural
+Dialogue: 0,0:03:44.11,0:03:46.87,Default,,0,0,0,,materials and is designed to protect people
+Dialogue: 0,0:03:46.87,0:03:48.80,Default,,0,0,0,,while leaving their hands free
+Dialogue: 0,0:03:48.80,0:03:51.09,Default,,0,0,0,,That matters when you are carrying something
+Dialogue: 0,0:03:51.09,0:03:53.05,Default,,0,0,0,,Walking through wet fields
+Dialogue: 0,0:03:53.05,0:03:54.00,Default,,0,0,0,,Working
+Dialogue: 0,0:03:54.00,0:03:55.01,Default,,0,0,0,,Traveling
+Dialogue: 0,0:03:55.01,0:03:57.61,Default,,0,0,0,,Or simply trying to get home through a storm
+Dialogue: 0,0:03:57.61,0:04:00.54,Default,,0,0,0,,In Mawsynram survival doesn't always look like
+Dialogue: 0,0:04:00.54,0:04:02.15,Default,,0,0,0,,advanced technology
+Dialogue: 0,0:04:02.15,0:04:05.09,Default,,0,0,0,,Sometimes it looks like a simple idea perfected
+Dialogue: 0,0:04:05.09,0:04:06.57,Default,,0,0,0,,over generations
+Dialogue: 0,0:04:06.57,0:04:09.22,Default,,0,0,0,,THE CHILDREN WHO GROW UP WITH THE RAIN Now
+Dialogue: 0,0:04:09.22,0:04:11.16,Default,,0,0,0,,imagine being a child here
+Dialogue: 0,0:04:11.16,0:04:12.23,Default,,0,0,0,,You wake up
+Dialogue: 0,0:04:12.23,0:04:13.62,Default,,0,0,0,,You look outside
+Dialogue: 0,0:04:13.62,0:04:14.79,Default,,0,0,0,,It is raining
+Dialogue: 0,0:04:14.79,0:04:16.45,Default,,0,0,0,,You put on your clothes
+Dialogue: 0,0:04:16.45,0:04:18.37,Default,,0,0,0,,You protect your school books
+Dialogue: 0,0:04:18.37,0:04:19.90,Default,,0,0,0,,And you walk to school
+Dialogue: 0,0:04:19.90,0:04:22.55,Default,,0,0,0,,The rain doesn't cancel ordinary life every
+Dialogue: 0,0:04:22.55,0:04:23.98,Default,,0,0,0,,time it arrives
+Dialogue: 0,0:04:23.98,0:04:26.33,Default,,0,0,0,,Children still learn mathematics
+Dialogue: 0,0:04:26.33,0:04:27.38,Default,,0,0,0,,They read
+Dialogue: 0,0:04:27.38,0:04:28.45,Default,,0,0,0,,They play
+Dialogue: 0,0:04:28.45,0:04:30.15,Default,,0,0,0,,They talk to their friends
+Dialogue: 0,0:04:30.15,0:04:32.50,Default,,0,0,0,,They grow up with the same dreams as children
+Dialogue: 0,0:04:32.50,0:04:34.32,Default,,0,0,0,,almost anywhere else
+Dialogue: 0,0:04:34.32,0:04:36.59,Default,,0,0,0,,The difference is that they learn very early
+Dialogue: 0,0:04:36.59,0:04:38.34,Default,,0,0,0,,how to read the landscape
+Dialogue: 0,0:04:38.34,0:04:40.50,Default,,0,0,0,,They know when a stream is safe
+Dialogue: 0,0:04:40.50,0:04:43.11,Default,,0,0,0,,They know how quickly water can rise
+Dialogue: 0,0:04:43.11,0:04:45.58,Default,,0,0,0,,They know that a beautiful waterfall can also
+Dialogue: 0,0:04:45.58,0:04:47.08,Default,,0,0,0,,become dangerous
+Dialogue: 0,0:04:47.08,0:04:48.88,Default,,0,0,0,,And they know that the weather can change the
+Dialogue: 0,0:04:48.88,0:04:51.09,Default,,0,0,0,,entire environment around them
+Dialogue: 0,0:04:51.09,0:04:54.52,Default,,0,0,0,,For them this isn't an extreme survival challenge
+Dialogue: 0,0:04:54.52,0:04:55.65,Default,,0,0,0,,It is home
+Dialogue: 0,0:04:55.65,0:04:58.75,Default,,0,0,0,,THE FOREST BUILDS ITS OWN BRIDGES But the most
+Dialogue: 0,0:04:58.75,0:05:01.44,Default,,0,0,0,,incredible adaptation in Meghalaya may not
+Dialogue: 0,0:05:01.44,0:05:02.61,Default,,0,0,0,,be a house
+Dialogue: 0,0:05:02.61,0:05:04.08,Default,,0,0,0,,It may be a bridge
+Dialogue: 0,0:05:04.08,0:05:06.61,Default,,0,0,0,,Deep in the forests local communities have
+Dialogue: 0,0:05:06.61,0:05:08.58,Default,,0,0,0,,learned to guide the roots of living rubber
+Dialogue: 0,0:05:08.58,0:05:11.30,Default,,0,0,0,,fig trees across streams and gaps
+Dialogue: 0,0:05:11.30,0:05:14.32,Default,,0,0,0,,Over many years those roots grow into structures
+Dialogue: 0,0:05:14.32,0:05:16.80,Default,,0,0,0,,strong enough to be used as bridges
+Dialogue: 0,0:05:16.80,0:05:19.04,Default,,0,0,0,,They are called living root bridges
+Dialogue: 0,0:05:19.04,0:05:20.84,Default,,0,0,0,,Think about what that means
+Dialogue: 0,0:05:20.84,0:05:23.12,Default,,0,0,0,,Most bridges are built from steel
+Dialogue: 0,0:05:23.12,0:05:24.20,Default,,0,0,0,,Concrete
+Dialogue: 0,0:05:24.20,0:05:25.04,Default,,0,0,0,,Wood
+Dialogue: 0,0:05:25.04,0:05:26.33,Default,,0,0,0,,Machines
+Dialogue: 0,0:05:26.33,0:05:28.89,Default,,0,0,0,,But here people can train a living tree to
+Dialogue: 0,0:05:28.89,0:05:31.07,Default,,0,0,0,,become part of the infrastructure
+Dialogue: 0,0:05:31.07,0:05:34.14,Default,,0,0,0,,The bridge doesn't simply exist in the forest
+Dialogue: 0,0:05:34.14,0:05:35.34,Default,,0,0,0,,It grows
+Dialogue: 0,0:05:35.34,0:05:38.02,Default,,0,0,0,,And the older it becomes the more established
+Dialogue: 0,0:05:38.02,0:05:39.70,Default,,0,0,0,,the structure can become
+Dialogue: 0,0:05:39.70,0:05:42.80,Default,,0,0,0,,This is not just a beautiful tourist attraction
+Dialogue: 0,0:05:42.80,0:05:44.99,Default,,0,0,0,,It represents something much deeper about the
+Dialogue: 0,0:05:44.99,0:05:46.53,Default,,0,0,0,,people of this region
+Dialogue: 0,0:05:46.53,0:05:48.87,Default,,0,0,0,,They learned to work with the environment instead
+Dialogue: 0,0:05:48.87,0:05:51.06,Default,,0,0,0,,of constantly fighting against it
+Dialogue: 0,0:05:51.06,0:05:53.71,Default,,0,0,0,,THE LAND THAT LOOKS LIKE ANOTHER WORLD Step
+Dialogue: 0,0:05:53.71,0:05:55.96,Default,,0,0,0,,away from the village and Mawsynram becomes
+Dialogue: 0,0:05:55.96,0:05:57.42,Default,,0,0,0,,even more dramatic
+Dialogue: 0,0:05:57.42,0:06:00.41,Default,,0,0,0,,The Khasi Hills rise through clouds and mist
+Dialogue: 0,0:06:00.41,0:06:02.68,Default,,0,0,0,,Waterfalls appear from cliffs
+Dialogue: 0,0:06:02.68,0:06:05.17,Default,,0,0,0,,Green valleys disappear into fog
+Dialogue: 0,0:06:05.17,0:06:08.09,Default,,0,0,0,,During the monsoon the landscape can look almost
+Dialogue: 0,0:06:08.09,0:06:09.02,Default,,0,0,0,,unreal
+Dialogue: 0,0:06:09.02,0:06:11.89,Default,,0,0,0,,A road can disappear behind a curtain of falling
+Dialogue: 0,0:06:11.89,0:06:12.71,Default,,0,0,0,,water
+Dialogue: 0,0:06:12.71,0:06:15.82,Default,,0,0,0,,A small stream can suddenly become powerful
+Dialogue: 0,0:06:15.82,0:06:18.57,Default,,0,0,0,,The same rain that makes daily life difficult
+Dialogue: 0,0:06:18.57,0:06:21.67,Default,,0,0,0,,also creates one of the most spectacular landscapes
+Dialogue: 0,0:06:21.67,0:06:22.64,Default,,0,0,0,,in India
+Dialogue: 0,0:06:22.64,0:06:24.74,Default,,0,0,0,,And that is another contradiction
+Dialogue: 0,0:06:24.74,0:06:27.13,Default,,0,0,0,,The weather that outsiders might describe as
+Dialogue: 0,0:06:27.13,0:06:29.45,Default,,0,0,0,,miserable is part of what makes this place
+Dialogue: 0,0:06:29.45,0:06:30.45,Default,,0,0,0,,beautiful
+Dialogue: 0,0:06:30.45,0:06:32.98,Default,,0,0,0,,Without the rain the forests would not look
+Dialogue: 0,0:06:32.98,0:06:33.91,Default,,0,0,0,,the same
+Dialogue: 0,0:06:33.91,0:06:36.24,Default,,0,0,0,,The waterfalls would not exist in the same
+Dialogue: 0,0:06:36.24,0:06:36.96,Default,,0,0,0,,way
+Dialogue: 0,0:06:36.96,0:06:39.67,Default,,0,0,0,,The hills would not have the same character
+Dialogue: 0,0:06:39.67,0:06:42.14,Default,,0,0,0,,The rain is both the problem and the reason
+Dialogue: 0,0:06:42.14,0:06:44.71,Default,,0,0,0,,the landscape is so extraordinary
+Dialogue: 0,0:06:44.71,0:06:47.55,Default,,0,0,0,,BUT THE RAIN DOES NOT LAST FOREVER Here is
+Dialogue: 0,0:06:47.55,0:06:49.85,Default,,0,0,0,,something many people don't expect
+Dialogue: 0,0:06:49.85,0:06:52.73,Default,,0,0,0,,Mawsynram is not simply wet every single day
+Dialogue: 0,0:06:52.73,0:06:53.64,Default,,0,0,0,,of the year
+Dialogue: 0,0:06:53.64,0:06:56.99,Default,,0,0,0,,Most of the enormous annual rainfall is concentrated
+Dialogue: 0,0:06:56.99,0:06:58.77,Default,,0,0,0,,in the monsoon season
+Dialogue: 0,0:06:58.77,0:07:02.16,Default,,0,0,0,,And when the wet season ends the story changes
+Dialogue: 0,0:07:02.16,0:07:04.12,Default,,0,0,0,,Streams can become smaller
+Dialogue: 0,0:07:04.12,0:07:05.85,Default,,0,0,0,,Waterfalls can weaken
+Dialogue: 0,0:07:05.85,0:07:07.96,Default,,0,0,0,,The landscape begins to dry
+Dialogue: 0,0:07:07.96,0:07:10.16,Default,,0,0,0,,The clouds become less dominant
+Dialogue: 0,0:07:10.16,0:07:12.82,Default,,0,0,0,,And people have to think about the months ahead
+Dialogue: 0,0:07:12.82,0:07:14.95,Default,,0,0,0,,This creates another challenge
+Dialogue: 0,0:07:14.95,0:07:17.71,Default,,0,0,0,,The people of Mawsynram cannot simply assume
+Dialogue: 0,0:07:17.71,0:07:19.95,Default,,0,0,0,,that because they received enormous rainfall
+Dialogue: 0,0:07:19.95,0:07:22.46,Default,,0,0,0,,last month they will have unlimited usable
+Dialogue: 0,0:07:22.46,0:07:23.84,Default,,0,0,0,,water forever
+Dialogue: 0,0:07:23.84,0:07:26.80,Default,,0,0,0,,The community has to adapt to both extremes
+Dialogue: 0,0:07:26.80,0:07:28.18,Default,,0,0,0,,Too much water
+Dialogue: 0,0:07:28.18,0:07:29.60,Default,,0,0,0,,Then much less
+Dialogue: 0,0:07:29.60,0:07:31.87,Default,,0,0,0,,And this is where traditional knowledge becomes
+Dialogue: 0,0:07:31.87,0:07:32.89,Default,,0,0,0,,valuable
+Dialogue: 0,0:07:32.89,0:07:35.62,Default,,0,0,0,,HOW PEOPLE LEARN TO READ THE LAND Living in
+Dialogue: 0,0:07:35.62,0:07:37.93,Default,,0,0,0,,an extreme environment teaches people to pay
+Dialogue: 0,0:07:37.93,0:07:38.88,Default,,0,0,0,,attention
+Dialogue: 0,0:07:38.88,0:07:41.02,Default,,0,0,0,,The shape of the clouds matters
+Dialogue: 0,0:07:41.02,0:07:43.27,Default,,0,0,0,,The direction of the wind matters
+Dialogue: 0,0:07:43.27,0:07:45.55,Default,,0,0,0,,The condition of a road matters
+Dialogue: 0,0:07:45.55,0:07:47.56,Default,,0,0,0,,The sound of a river matters
+Dialogue: 0,0:07:47.56,0:07:50.05,Default,,0,0,0,,A person who has lived here for decades can
+Dialogue: 0,0:07:50.05,0:07:52.78,Default,,0,0,0,,look at the landscape differently from a visitor
+Dialogue: 0,0:07:52.78,0:07:54.73,Default,,0,0,0,,A tourist sees a waterfall
+Dialogue: 0,0:07:54.73,0:07:57.70,Default,,0,0,0,,A local may also see the road beneath it
+Dialogue: 0,0:07:57.70,0:08:00.24,Default,,0,0,0,,A tourist sees beautiful clouds
+Dialogue: 0,0:08:00.24,0:08:02.53,Default,,0,0,0,,A farmer may be thinking about the next few
+Dialogue: 0,0:08:02.53,0:08:03.99,Default,,0,0,0,,hours of weather
+Dialogue: 0,0:08:03.99,0:08:06.24,Default,,0,0,0,,A visitor sees endless water
+Dialogue: 0,0:08:06.24,0:08:08.24,Default,,0,0,0,,A family thinks about where that water will
+Dialogue: 0,0:08:08.24,0:08:08.97,Default,,0,0,0,,go
+Dialogue: 0,0:08:08.97,0:08:11.35,Default,,0,0,0,,This is what happens when nature becomes part
+Dialogue: 0,0:08:11.35,0:08:12.70,Default,,0,0,0,,of everyday life
+Dialogue: 0,0:08:12.70,0:08:15.38,Default,,0,0,0,,You stop treating the environment as scenery
+Dialogue: 0,0:08:15.38,0:08:17.62,Default,,0,0,0,,You start treating it as information
+Dialogue: 0,0:08:17.62,0:08:20.59,Default,,0,0,0,,THE PEOPLE OF THE CLOUDS Mawsynram is part
+Dialogue: 0,0:08:20.59,0:08:23.79,Default,,0,0,0,,of Meghalaya a region strongly associated with
+Dialogue: 0,0:08:23.79,0:08:25.20,Default,,0,0,0,,Khasi culture
+Dialogue: 0,0:08:25.20,0:08:28.12,Default,,0,0,0,,The Khasi people have a distinctive matrilineal
+Dialogue: 0,0:08:28.12,0:08:29.56,Default,,0,0,0,,social structure
+Dialogue: 0,0:08:29.56,0:08:32.30,Default,,0,0,0,,Lineage is traced through the mother and traditional
+Dialogue: 0,0:08:32.30,0:08:34.58,Default,,0,0,0,,inheritance gives an important role to the
+Dialogue: 0,0:08:34.58,0:08:35.92,Default,,0,0,0,,youngest daughter
+Dialogue: 0,0:08:35.92,0:08:37.51,Default,,0,0,0,,known as the Ka Khadduh
+Dialogue: 0,0:08:37.51,0:08:39.90,Default,,0,0,0,,That doesn't mean this is simply a society
+Dialogue: 0,0:08:39.90,0:08:42.10,Default,,0,0,0,,where women rule everything
+Dialogue: 0,0:08:42.10,0:08:44.52,Default,,0,0,0,,The reality is more complicated
+Dialogue: 0,0:08:44.52,0:08:47.56,Default,,0,0,0,,Men and women have different traditional roles
+Dialogue: 0,0:08:47.56,0:08:50.17,Default,,0,0,0,,families make decisions together and modern
+Dialogue: 0,0:08:50.17,0:08:52.45,Default,,0,0,0,,life is changing old customs
+Dialogue: 0,0:08:52.45,0:08:54.59,Default,,0,0,0,,But the system is still very different from
+Dialogue: 0,0:08:54.59,0:08:56.90,Default,,0,0,0,,what many people around the world are used
+Dialogue: 0,0:08:56.90,0:08:57.51,Default,,0,0,0,,to
+Dialogue: 0,0:08:57.51,0:08:59.77,Default,,0,0,0,,And this gives Mawsynram another layer to its
+Dialogue: 0,0:08:59.77,0:09:00.60,Default,,0,0,0,,story
+Dialogue: 0,0:09:00.60,0:09:02.66,Default,,0,0,0,,The environment is unusual
+Dialogue: 0,0:09:02.66,0:09:04.80,Default,,0,0,0,,The landscape is unusual
+Dialogue: 0,0:09:04.80,0:09:07.65,Default,,0,0,0,,And the social structure is unusual too
+Dialogue: 0,0:09:07.65,0:09:10.80,Default,,0,0,0,,THE FOOD OF A WET WORLD Every extreme environment
+Dialogue: 0,0:09:10.80,0:09:13.15,Default,,0,0,0,,eventually changes what people eat
+Dialogue: 0,0:09:13.15,0:09:16.27,Default,,0,0,0,,Here farming has to work with heavy rainfall
+Dialogue: 0,0:09:16.27,0:09:18.70,Default,,0,0,0,,steep terrain and changing seasons
+Dialogue: 0,0:09:18.70,0:09:21.69,Default,,0,0,0,,The surrounding region is known for agriculture
+Dialogue: 0,0:09:21.69,0:09:24.73,Default,,0,0,0,,forests and a wide variety of plants
+Dialogue: 0,0:09:24.73,0:09:27.02,Default,,0,0,0,,Food is not simply something people buy from
+Dialogue: 0,0:09:27.02,0:09:28.27,Default,,0,0,0,,a supermarket
+Dialogue: 0,0:09:28.27,0:09:31.41,Default,,0,0,0,,For many families it is connected to the land
+Dialogue: 0,0:09:31.41,0:09:33.40,Default,,0,0,0,,And the land has its own rhythm
+Dialogue: 0,0:09:33.40,0:09:35.81,Default,,0,0,0,,The monsoon can make everything explode with
+Dialogue: 0,0:09:35.81,0:09:36.69,Default,,0,0,0,,life
+Dialogue: 0,0:09:36.69,0:09:37.88,Default,,0,0,0,,Plants grow
+Dialogue: 0,0:09:37.88,0:09:39.54,Default,,0,0,0,,Fields become green
+Dialogue: 0,0:09:39.54,0:09:41.31,Default,,0,0,0,,Water becomes abundant
+Dialogue: 0,0:09:41.31,0:09:44.31,Default,,0,0,0,,But excessive rain can also damage crops wash
+Dialogue: 0,0:09:44.31,0:09:47.31,Default,,0,0,0,,away soil and make transportation difficult
+Dialogue: 0,0:09:47.31,0:09:50.41,Default,,0,0,0,,So farming here is not about controlling nature
+Dialogue: 0,0:09:50.41,0:09:51.88,Default,,0,0,0,,It is about timing
+Dialogue: 0,0:09:51.88,0:09:54.12,Default,,0,0,0,,Plant at the wrong moment and the weather can
+Dialogue: 0,0:09:54.12,0:09:55.10,Default,,0,0,0,,punish you
+Dialogue: 0,0:09:55.10,0:09:57.45,Default,,0,0,0,,Plant at the right moment and the same rain
+Dialogue: 0,0:09:57.45,0:09:59.73,Default,,0,0,0,,that seemed dangerous becomes your greatest
+Dialogue: 0,0:09:59.73,0:10:00.74,Default,,0,0,0,,advantage
+Dialogue: 0,0:10:00.74,0:10:03.85,Default,,0,0,0,,WHEN THE ROAD DISAPPEARS One of the most dramatic
+Dialogue: 0,0:10:03.85,0:10:06.76,Default,,0,0,0,,moments in Mawsynram can happen on the road
+Dialogue: 0,0:10:06.76,0:10:10.09,Default,,0,0,0,,Heavy rain can turn streams into powerful flows
+Dialogue: 0,0:10:10.09,0:10:13.24,Default,,0,0,0,,Water can rush across roads and under bridges
+Dialogue: 0,0:10:13.24,0:10:15.72,Default,,0,0,0,,A journey that normally takes a certain amount
+Dialogue: 0,0:10:15.72,0:10:18.51,Default,,0,0,0,,of time can suddenly become impossible
+Dialogue: 0,0:10:18.51,0:10:21.06,Default,,0,0,0,,And this is where the beauty of Mawsynram becomes
+Dialogue: 0,0:10:21.06,0:10:22.17,Default,,0,0,0,,dangerous
+Dialogue: 0,0:10:22.17,0:10:24.77,Default,,0,0,0,,The same waterfall that looks incredible on
+Dialogue: 0,0:10:24.77,0:10:27.30,Default,,0,0,0,,camera can become a serious hazard
+Dialogue: 0,0:10:27.30,0:10:29.74,Default,,0,0,0,,The same river that looks peaceful in the morning
+Dialogue: 0,0:10:29.74,0:10:32.15,Default,,0,0,0,,can become powerful during a storm
+Dialogue: 0,0:10:32.15,0:10:34.69,Default,,0,0,0,,The same road that looks perfectly normal can
+Dialogue: 0,0:10:34.69,0:10:36.81,Default,,0,0,0,,become difficult to cross
+Dialogue: 0,0:10:36.81,0:10:39.05,Default,,0,0,0,,This is why people who live here understand
+Dialogue: 0,0:10:39.05,0:10:41.55,Default,,0,0,0,,something visitors sometimes forget
+Dialogue: 0,0:10:41.55,0:10:44.54,Default,,0,0,0,,Extreme beauty can also mean extreme risk
+Dialogue: 0,0:10:44.54,0:10:47.83,Default,,0,0,0,,THE SOUND OF RAIN Now imagine spending an entire
+Dialogue: 0,0:10:47.83,0:10:48.76,Default,,0,0,0,,night here
+Dialogue: 0,0:10:48.76,0:10:50.36,Default,,0,0,0,,No city traffic
+Dialogue: 0,0:10:50.36,0:10:52.05,Default,,0,0,0,,No giant skyline
+Dialogue: 0,0:10:52.05,0:10:53.61,Default,,0,0,0,,No endless lights
+Dialogue: 0,0:10:53.61,0:10:56.00,Default,,0,0,0,,Just darkness mountains and rain
+Dialogue: 0,0:10:56.00,0:10:58.97,Default,,0,0,0,,At first the sound might feel relaxing
+Dialogue: 0,0:10:58.97,0:11:00.37,Default,,0,0,0,,Then it gets louder
+Dialogue: 0,0:11:00.37,0:11:01.48,Default,,0,0,0,,And louder
+Dialogue: 0,0:11:01.48,0:11:03.15,Default,,0,0,0,,The rain hits the roof
+Dialogue: 0,0:11:03.15,0:11:05.21,Default,,0,0,0,,Water moves through the landscape
+Dialogue: 0,0:11:05.21,0:11:07.30,Default,,0,0,0,,Wind passes through the trees
+Dialogue: 0,0:11:07.30,0:11:09.50,Default,,0,0,0,,And suddenly you understand something
+Dialogue: 0,0:11:09.50,0:11:12.18,Default,,0,0,0,,In most places weather is something that happens
+Dialogue: 0,0:11:12.18,0:11:13.55,Default,,0,0,0,,outside your home
+Dialogue: 0,0:11:13.55,0:11:16.47,Default,,0,0,0,,Here weather can dominate the entire atmosphere
+Dialogue: 0,0:11:16.47,0:11:17.55,Default,,0,0,0,,of your life
+Dialogue: 0,0:11:17.55,0:11:19.41,Default,,0,0,0,,It determines what you hear
+Dialogue: 0,0:11:19.41,0:11:20.54,Default,,0,0,0,,What you wear
+Dialogue: 0,0:11:20.54,0:11:21.69,Default,,0,0,0,,Where you walk
+Dialogue: 0,0:11:21.69,0:11:22.96,Default,,0,0,0,,How you travel
+Dialogue: 0,0:11:22.96,0:11:24.32,Default,,0,0,0,,What farmers do
+Dialogue: 0,0:11:24.32,0:11:26.43,Default,,0,0,0,,And sometimes whether you can leave your house
+Dialogue: 0,0:11:26.43,0:11:27.25,Default,,0,0,0,,at all
+Dialogue: 0,0:11:27.25,0:11:29.03,Default,,0,0,0,,Yet morning still comes
+Dialogue: 0,0:11:29.03,0:11:30.65,Default,,0,0,0,,People still wake up
+Dialogue: 0,0:11:30.65,0:11:32.57,Default,,0,0,0,,Children still go to school
+Dialogue: 0,0:11:32.57,0:11:34.16,Default,,0,0,0,,Farmers still work
+Dialogue: 0,0:11:34.16,0:11:35.71,Default,,0,0,0,,Markets still open
+Dialogue: 0,0:11:35.71,0:11:37.15,Default,,0,0,0,,Life continues
+Dialogue: 0,0:11:37.15,0:11:39.89,Default,,0,0,0,,THE SECRET OF MAWSYNRAM And perhaps that is
+Dialogue: 0,0:11:39.89,0:11:42.10,Default,,0,0,0,,the biggest secret of this place
+Dialogue: 0,0:11:42.10,0:11:44.01,Default,,0,0,0,,People don't survive here because they are
+Dialogue: 0,0:11:44.01,0:11:45.93,Default,,0,0,0,,somehow immune to the rain
+Dialogue: 0,0:11:45.93,0:11:48.00,Default,,0,0,0,,They survive because they stopped trying to
+Dialogue: 0,0:11:48.00,0:11:50.10,Default,,0,0,0,,live as though the rain wasn't there
+Dialogue: 0,0:11:50.10,0:11:51.58,Default,,0,0,0,,They built differently
+Dialogue: 0,0:11:51.58,0:11:53.30,Default,,0,0,0,,They dressed differently
+Dialogue: 0,0:11:53.30,0:11:54.96,Default,,0,0,0,,They traveled differently
+Dialogue: 0,0:11:54.96,0:11:56.58,Default,,0,0,0,,They farmed differently
+Dialogue: 0,0:11:56.58,0:11:58.26,Default,,0,0,0,,They learned the landscape
+Dialogue: 0,0:11:58.26,0:12:01.12,Default,,0,0,0,,They developed traditions around the environment
+Dialogue: 0,0:12:01.12,0:12:02.33,Default,,0,0,0,,They adapted
+Dialogue: 0,0:12:02.33,0:12:04.46,Default,,0,0,0,,And that is one of the most important lessons
+Dialogue: 0,0:12:04.46,0:12:06.85,Default,,0,0,0,,from extreme places around the world
+Dialogue: 0,0:12:06.85,0:12:09.72,Default,,0,0,0,,Human beings don't always survive by defeating
+Dialogue: 0,0:12:09.72,0:12:10.64,Default,,0,0,0,,nature
+Dialogue: 0,0:12:10.64,0:12:13.37,Default,,0,0,0,,Sometimes they survive by understanding it
+Dialogue: 0,0:12:13.37,0:12:16.30,Default,,0,0,0,,A desert community learns to live with heat
+Dialogue: 0,0:12:16.30,0:12:19.11,Default,,0,0,0,,An Arctic community learns to live with cold
+Dialogue: 0,0:12:19.11,0:12:21.96,Default,,0,0,0,,And here people learned to live with water
+Dialogue: 0,0:12:21.96,0:12:25.07,Default,,0,0,0,,THE FUTURE But Mawsynram is not frozen in the
+Dialogue: 0,0:12:25.07,0:12:25.98,Default,,0,0,0,,past
+Dialogue: 0,0:12:25.98,0:12:27.35,Default,,0,0,0,,Roads improve
+Dialogue: 0,0:12:27.35,0:12:30.01,Default,,0,0,0,,Phones connect people to the rest of the world
+Dialogue: 0,0:12:30.01,0:12:32.97,Default,,0,0,0,,Young people leave for education and jobs
+Dialogue: 0,0:12:32.97,0:12:36.00,Default,,0,0,0,,Tourism is bringing new attention to the region
+Dialogue: 0,0:12:36.00,0:12:38.61,Default,,0,0,0,,And traditional ways of life are changing
+Dialogue: 0,0:12:38.61,0:12:40.71,Default,,0,0,0,,That creates a difficult question
+Dialogue: 0,0:12:40.71,0:12:43.22,Default,,0,0,0,,How much of the old way of living can survive
+Dialogue: 0,0:12:43.22,0:12:45.48,Default,,0,0,0,,as modern life becomes easier
+Dialogue: 0,0:12:45.48,0:12:46.98,Default,,0,0,0,,And should it survive
+Dialogue: 0,0:12:46.98,0:12:49.47,Default,,0,0,0,,Some traditions are incredibly useful
+Dialogue: 0,0:12:49.47,0:12:52.60,Default,,0,0,0,,Others naturally change with every generation
+Dialogue: 0,0:12:52.60,0:12:55.37,Default,,0,0,0,,The goal is not necessarily to freeze Mawsynram
+Dialogue: 0,0:12:55.37,0:12:56.32,Default,,0,0,0,,in time
+Dialogue: 0,0:12:56.32,0:12:58.30,Default,,0,0,0,,It is to allow the people who live here to
+Dialogue: 0,0:12:58.30,0:13:00.25,Default,,0,0,0,,decide what they want their future to look
+Dialogue: 0,0:13:00.25,0:13:00.98,Default,,0,0,0,,like
+Dialogue: 0,0:13:00.98,0:13:03.04,Default,,0,0,0,,Because the most important thing about this
+Dialogue: 0,0:13:03.04,0:13:05.32,Default,,0,0,0,,place isn't the rainfall record
+Dialogue: 0,0:13:05.32,0:13:07.50,Default,,0,0,0,,It is the people living beneath it
+Dialogue: 0,0:13:07.50,0:13:10.07,Default,,0,0,0,,THE QUESTION So imagine you were offered a
+Dialogue: 0,0:13:10.07,0:13:11.08,Default,,0,0,0,,house here
+Dialogue: 0,0:13:11.08,0:13:13.50,Default,,0,0,0,,Beautiful green mountains outside
+Dialogue: 0,0:13:13.50,0:13:15.51,Default,,0,0,0,,Waterfalls after the rain
+Dialogue: 0,0:13:15.51,0:13:17.50,Default,,0,0,0,,Clouds moving through the hills
+Dialogue: 0,0:13:17.50,0:13:18.57,Default,,0,0,0,,Fresh air
+Dialogue: 0,0:13:18.57,0:13:20.96,Default,,0,0,0,,A completely different way of life
+Dialogue: 0,0:13:20.96,0:13:22.66,Default,,0,0,0,,But there is one condition
+Dialogue: 0,0:13:22.66,0:13:26.07,Default,,0,0,0,,For part of the year the rain becomes overwhelming
+Dialogue: 0,0:13:26.07,0:13:27.74,Default,,0,0,0,,Your roads can flood
+Dialogue: 0,0:13:27.74,0:13:29.45,Default,,0,0,0,,Your plans can change
+Dialogue: 0,0:13:29.45,0:13:31.32,Default,,0,0,0,,Your clothes can stay wet
+Dialogue: 0,0:13:31.32,0:13:34.17,Default,,0,0,0,,And water can become both your greatest resource
+Dialogue: 0,0:13:34.17,0:13:35.91,Default,,0,0,0,,and your biggest challenge
+Dialogue: 0,0:13:35.91,0:13:37.07,Default,,0,0,0,,Would you stay
+Dialogue: 0,0:13:37.07,0:13:39.70,Default,,0,0,0,,For the people of Mawsynram that question has
+Dialogue: 0,0:13:39.70,0:13:41.23,Default,,0,0,0,,already been answered
+Dialogue: 0,0:13:41.23,0:13:42.35,Default,,0,0,0,,They stayed
+Dialogue: 0,0:13:42.35,0:13:43.89,Default,,0,0,0,,They built lives here
+Dialogue: 0,0:13:43.89,0:13:45.74,Default,,0,0,0,,They raised families here
+Dialogue: 0,0:13:45.74,0:13:47.71,Default,,0,0,0,,They created traditions here
+Dialogue: 0,0:13:47.71,0:13:49.68,Default,,0,0,0,,They learned to read the clouds
+Dialogue: 0,0:13:49.68,0:13:51.84,Default,,0,0,0,,They learned to work with the hills
+Dialogue: 0,0:13:51.84,0:13:53.81,Default,,0,0,0,,They learned how to turn living trees into
+Dialogue: 0,0:13:53.81,0:13:54.79,Default,,0,0,0,,bridges
+Dialogue: 0,0:13:54.79,0:13:56.60,Default,,0,0,0,,And they learned something that most of us
+Dialogue: 0,0:13:56.60,0:13:58.14,Default,,0,0,0,,rarely have to learn
+Dialogue: 0,0:13:58.14,0:14:00.53,Default,,0,0,0,,The environment doesn't need to become comfortable
+Dialogue: 0,0:14:00.53,0:14:02.41,Default,,0,0,0,,for life to become normal
+Dialogue: 0,0:14:02.41,0:14:05.07,Default,,0,0,0,,Life becomes normal when people adapt
+Dialogue: 0,0:14:05.07,0:14:08.03,Default,,0,0,0,,THE LAST RAIN The clouds begin to move across
+Dialogue: 0,0:14:08.03,0:14:09.42,Default,,0,0,0,,the mountains again
+Dialogue: 0,0:14:09.42,0:14:11.57,Default,,0,0,0,,A road disappears into mist
+Dialogue: 0,0:14:11.57,0:14:13.68,Default,,0,0,0,,A waterfall grows louder
+Dialogue: 0,0:14:13.68,0:14:16.77,Default,,0,0,0,,A child pulls a rain shield over their body
+Dialogue: 0,0:14:16.77,0:14:18.59,Default,,0,0,0,,Someone closes a door
+Dialogue: 0,0:14:18.59,0:14:20.56,Default,,0,0,0,,Someone else steps outside
+Dialogue: 0,0:14:20.56,0:14:23.23,Default,,0,0,0,,And somewhere in the green hills of Meghalaya
+Dialogue: 0,0:14:23.23,0:14:24.92,Default,,0,0,0,,another storm begins
+Dialogue: 0,0:14:24.92,0:14:27.28,Default,,0,0,0,,For a visitor it might look like an extreme
+Dialogue: 0,0:14:27.28,0:14:28.09,Default,,0,0,0,,event
+Dialogue: 0,0:14:28.09,0:14:30.92,Default,,0,0,0,,For the people of Mawsynram it is simply another
+Dialogue: 0,0:14:30.92,0:14:32.10,Default,,0,0,0,,part of life
+Dialogue: 0,0:14:32.10,0:14:34.49,Default,,0,0,0,,Almost twelve meters of rain fall here in an
+Dialogue: 0,0:14:34.49,0:14:35.59,Default,,0,0,0,,average year
+Dialogue: 0,0:14:35.59,0:14:38.10,Default,,0,0,0,,But the real story is not the number
+Dialogue: 0,0:14:38.10,0:14:40.56,Default,,0,0,0,,The real story is what people have built around
+Dialogue: 0,0:14:40.56,0:14:41.11,Default,,0,0,0,,it
+Dialogue: 0,0:14:41.11,0:14:42.79,Default,,0,0,0,,Homes designed for rain
+Dialogue: 0,0:14:42.79,0:14:44.89,Default,,0,0,0,,Traditions shaped by the land
+Dialogue: 0,0:14:44.89,0:14:48.25,Default,,0,0,0,,Living bridges that grow instead of being constructed
+Dialogue: 0,0:14:48.25,0:14:50.16,Default,,0,0,0,,Children who learn to walk through a world
+Dialogue: 0,0:14:50.16,0:14:51.34,Default,,0,0,0,,of clouds
+Dialogue: 0,0:14:51.34,0:14:53.42,Default,,0,0,0,,And communities that have turned one of Earth's
+Dialogue: 0,0:14:53.42,0:14:55.84,Default,,0,0,0,,most extreme environments into home
+Dialogue: 0,0:14:55.84,0:14:59.00,Default,,0,0,0,,Maybe that is what makes Mawsynram so fascinating
+Dialogue: 0,0:14:59.00,0:15:01.48,Default,,0,0,0,,It reminds us that humans don't always need
+Dialogue: 0,0:15:01.48,0:15:03.42,Default,,0,0,0,,to change the world around them
+Dialogue: 0,0:15:03.42,0:15:05.56,Default,,0,0,0,,Sometimes the most impressive thing they can
+Dialogue: 0,0:15:05.56,0:15:07.53,Default,,0,0,0,,do is change themselves
+Dialogue: 0,0:15:07.53,0:15:09.29,Default,,0,0,0,,The rain keeps falling
+Dialogue: 0,0:15:09.29,0:15:11.99,Default,,0,0,0,,The mountains keep rising into the clouds
+Dialogue: 0,0:15:11.99,0:15:13.68,Default,,0,0,0,,The rivers keep moving
+Dialogue: 0,0:15:13.68,0:15:15.31,Default,,0,0,0,,And life continues
+Dialogue: 0,0:15:15.31,0:15:16.79,Default,,0,0,0,,This is Mawsynram
+Dialogue: 0,0:15:16.79,0:15:19.29,Default,,0,0,0,,The place where almost twelve meters of rain
+Dialogue: 0,0:15:19.29,0:15:20.79,Default,,0,0,0,,can fall in a year
+Dialogue: 0,0:15:20.79,0:15:22.53,Default,,0,0,0,,And where people have learned that even the
+Dialogue: 0,0:15:22.53,0:15:25.11,Default,,0,0,0,,wettest place on Earth can become home
+Dialogue: 0,0:15:25.11,0:15:27.06,Default,,0,0,0,,This is Extreme Earth Life
+Dialogue: 0,0:15:27.06,0:15:28.46,Default,,0,0,0,,Life Beyond the Limits
